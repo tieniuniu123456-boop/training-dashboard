@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "project_start": "2026-12-24",
+  "project_weeks": 12,
+  "monthly_period_weeks": 4,
+  "indirect_credit": 0.5,
+  "targets_per_week": {
+    "chest": 20,
+    "upper_chest": 10,
+    "middle_delts": 20,
+    "front_delts": 10,
+    "back": 10,
+    "biceps": 10,
+    "triceps": 10,
+    "legs": 10
+  },
+  "records": [
+    {
+      "date": "2026-12-24",
+      "exercises": [
+        {
+          "name": "杠铃卧推",
+          "sets": 5,
+          "load_kg": 60,
+          "direct": [
+            "chest"
+          ],
+          "indirect": [
+            "front_delts",
+            "triceps"
+          ]
+        },
+        {
+          "name": "哑铃卧推",
+          "sets": 0,
+          "load_kg": 15,
+          "note": "组数未单独拆分，包含在整体胸部5组内",
+          "direct": [],
+          "indirect": []
+        },
+        {
+          "name": "上斜卧推",
+          "sets": 5,
+          "load_kg": 15,
+          "direct": [
+            "upper_chest"
+          ],
+          "indirect": [
+            "front_delts",
+            "triceps"
+          ]
+        },
+        {
+          "name": "对卧卧推",
+          "sets": 0,
+          "load_kg": 15,
+          "note": "组数未单独拆分，包含在上胸5组内",
+          "direct": [],
+          "indirect": []
+        },
+        {
+          "name": "绳索直臂（动作待确认）",
+          "sets": 1,
+          "direct": [
+            "triceps"
+          ],
+          "indirect": []
+        },
+        {
+          "name": "飞鸟",
+          "sets": 4,
+          "direct": [
+            "middle_delts"
+          ],
+          "indirect": []
+        }
+      ],
+      "notes": "整体胸部5组、上胸5组独立统计；动作组数未拆分的卧推变式不重复计数。绳索动作待确认。"
+    }
+  ]
+}
